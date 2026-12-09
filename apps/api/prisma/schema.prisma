@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Explainer {
+  id            Int      @id @default(autoincrement())
+  slug          String   @unique
+  category      String
+  updatedAt     String
+  videoTitle    String
+  videoSummary  String
+  videoDuration String   @default("0:60")
+  featuredVideo Boolean  @default(true)
+  youtubeUrl    String
+  instagramUrl  String
+  question      String
+  tldr          String
+  analogyTitle  String
+  analogyText   String
+  takeawaysJson String
+  detailsJson   String   @default("[]")
+  createdAt     DateTime @default(now())
+}
+
+model PartnerInquiry {
+  id        String   @id @default(cuid())
+  brand     String
+  email     String
+  format    String
+  brief     String   @default("")
+  createdAt DateTime @default(now())
+}
+
+model TopicSuggestion {
+  id        String   @id @default(cuid())
+  category  String
+  topic     String
+  createdAt DateTime @default(now())
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}

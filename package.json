@@ -1,0 +1,23 @@
+{
+  "name": "easy-peasy-explains",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Easy Peasy Explains — Next.js (Netlify) + NestJS + Prisma (AIC Cloud VPS) AEO Platform",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=@easypeasy/shared && npm run build --workspace=@easypeasy/api && npm run build --workspace=@easypeasy/web",
+    "dev:api": "npm run dev --workspace=@easypeasy/api",
+    "dev:web": "npm run dev --workspace=@easypeasy/web",
+    "db:seed": "npm run db:seed --workspace=@easypeasy/api",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

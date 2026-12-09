@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #faf8f2;
+  --bg-muted: #f3efe6;
+  --surface: #ffffff;
+  --ink: #14171f;
+  --ink-soft: #4b5563;
+  --ink-muted: #6b7280;
+  --yellow: #facc15;
+  --yellow-soft: #fef08a;
+  --yellow-pale: #fef9c3;
+  --indigo: #4f46e5;
+  --indigo-dark: #4338ca;
+  --border: #14171f;
+  --shadow-sm: 2px 2px 0px #14171f;
+  --shadow-md: 4px 4px 0px #14171f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+.epe-container {
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.epe-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-md);
+}
+
+.epe-card-yellow {
+  background: var(--yellow);
+}
+
+.epe-card-yellow-pale {
+  background: var(--yellow-soft);
+}
+
+.epe-card-cream {
+  background: var(--bg-muted);
+}
+
+.epe-card-dark {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.epe-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+  text-decoration: none;
+}
+
+.epe-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px var(--border);
+}
+
+.epe-btn-yellow {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.epe-btn-dark {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.epe-btn-white {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.epe-btn-indigo {
+  background: var(--indigo);
+  color: #ffffff;
+}
+
+.epe-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.epe-pill-yellow {
+  background: var(--yellow);
+}
+
+.epe-eyebrow {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--indigo);
+}
